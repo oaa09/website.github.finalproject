@@ -1,0 +1,44 @@
+---
+title: "Professional Experience"
+format: 
+  html: 
+    css: homepage.css
+---
+
+# Water Education Student Coordinator \| Colorado Water Center \| September 2026 - Current
+
+○ Support the planning and delivery of Project WET and the Water Workforce Summit and Career Fair.
+
+○ Manage event logistics, registrations, outreach, and educational materials for water education and workforce development initiatives.
+
+○ Coordinate stakeholder communications, research, reporting, and administrative processes to support Colorado water education programs.
+
+# Volunteer Services Coordinator \| The Peregrine Fund \| January 2025 - August 2026
+
+○ Managed, coordinated, and supported a team of 110+ volunteers across daily onsite service activities, special events, and off-site community engagement.
+
+○ Streamlined on boarding and training processes for 30+ new volunteers, improving clarity, consistency, and readiness for long‑term service roles.
+
+○ Engaged and educated the visiting public on worldwide conservation issues with a focus on the biology, behavior, and ecological significance of raptors.
+
+○ Managed and maintained an accurate volunteer database, calendar, and online community board.
+
+○ Gathered and reported data on volunteer engagement and AmeriCorps program impact.
+
+○ Collaborated with staff to develop methods to diversify, publicize, and expand educational efforts.
+
+# Environment Educator \| National Outdoor Learning Alliance \| July 2025 - December 2025
+
+○ Led outdoor education outings and experimental learning classes in natural science, cultural history, and human impacts on Earth systems for ages 3 to 12.
+
+○ Facilitated activities promoting environmental stewardship, teamwork, and contextual understanding of ecological patterns and their significance in environmental sustainability.
+
+○ Implemented nature-based and place-based learning strategies.
+
+# Research Assistance \| Utah State University \| July 2024 - October 2024
+
+○ Executed multi‑site field research across Boise National Forest, gathering visitor use data at trail heads, campgrounds, water‑based recreation areas, and resort facilities to support forest wide recreation monitoring.
+
+○ Independently navigated complex and remote road networks to reach daily survey coordinates, applying strong spatial awareness and field safety practices in challenging terrain.
+
+○ Oversaw data management and reporting for visitor surveys, contributing analyses on visitation patterns, economic impact modeling, recreation infrastructure condition assessments, and annual visitation estimates used by forest managers.

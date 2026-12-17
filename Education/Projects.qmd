@@ -1,0 +1,99 @@
+---
+title: "Projects"
+format: html
+'resources': 
+  - Sample1.pdf
+  - Sample2.pdf
+  - Sample3.pdf
+  - Capstone.pdf
+  - Germany.pdf
+sidebar: education
+---
+
+## Swainsons Hawk Observations by Idaho Counties using R - Fall 2026
+
+```{r setup, include=FALSE}
+```
+
+```{r Source Code}
+#| include: false
+# function to check for package installation, then install and load libraries
+packageLoad <-
+  function(x) {
+    for (i in 1:length(x)) {
+      if (!x[i] %in% installed.packages()) {
+        install.packages(x[i])
+      }
+      library(x[i], character.only = TRUE)
+    }
+  }
+
+
+# vector of packages to load
+packages <- c('tidyverse',
+              'palmerpenguins',
+              'sf',
+              'terra',
+              'tmap',
+              'rmarkdown',
+              'tigris',
+              'elevatr',
+              'rgbif',
+              'jsonlite',
+              'plotly',
+              'mapview',
+              "leaflet")
+
+packageLoad(packages)
+```
+
+```{r}
+#| echo: true
+#| fig-height: 8
+#| fig-width: 6
+ID_counties <- counties(state = "ID")
+
+swainson_key <- name_backbone(name = "Buteo swainsoni")$usageKey
+
+swainson <- occ_search(taxonKey = swainson_key, stateProvince = "Idaho", hasCoordinate = TRUE, limit = 1000)$data
+
+occ_sh <- swainson %>%
+  st_as_sf(
+    coords = c("decimalLongitude", "decimalLatitude"), crs = 4326)
+
+occ_prj <- st_transform(occ_sh, st_crs(ID_counties))
+
+ID_counties$hawk_count <- lengths(st_intersects(ID_counties, occ_prj))
+
+tmap_options(component.autoscale = FALSE)
+tm_shape(ID_counties) +
+  tm_polygons(fill = "hawk_count",
+              fill.scale = tm_scale_intervals(style = "jenks", n = 5, values = "brewer.greens"),
+              fill.legend = tm_legend(title = "Swainson's Hawk Observations by Idaho Counties"),
+              fill.chart = tm_chart_histogram()) +
+  tm_layout(frame = TRUE) +
+  tm_scalebar(position = c("center", "top")) +
+  tm_compass(position = c("right", "top")) +
+  tm_credits("Credits: RGBIF and US Census TIGER/Line", position = c("right", "bottom"))
+
+```
+
+### Multiple Level Country Polices Case Study on Germany - Fall 2026
+
+{{< pdf Germany.pdf width=100% height=800 >}}
+
+### Undergraduate Capstone Poster - Spring 2024
+
+{{< pdf Capstone.pdf width=100% height=800 >}}
+
+### The Impact of Salmon for Native American Tribes within the Columbia River Basin - Spring 2024
+
+{{< pdf Sample1.pdf width=100% height=800 >}}
+
+### Freedom Scores Effect on The Fragility Index of a State - Fall 2023
+
+{{< pdf Sample2.pdf width=100% height=800 >}}
+
+### Political Philosophy Writing Sample - Fall 2021
+
+{{< pdf Sample3.pdf width=100% height=800 >}}

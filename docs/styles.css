@@ -1,1 +1,24 @@
-/* css styles */
+
+.navbar .dropdown-menu {background-color: #F5F5F5 !important;border-radius: 8px;}
+
+.navbar .dropdown-item {color: #245A73 !important;}
+
+.navbar .dropdown-item:hover,.navbar .dropdown-item:focus {background-color: 		#B8D8BA !important;color: white !important;}
+
+.navbar .dropdown-item.active {background-color: #245A73 !important;color: white !important;}
+
+
+
+
+
+
+
+#TOC .nav-link {color: #245A73 !important;}
+
+#TOC .nav-link.active {color: #245A73 !important;border-left-color: #4F8FBA !important; font-weight: bold;}
+
+#TOC .nav-link:hover {color: #6B8F71 !important;}
+
+#toc-title {color: #1D2B35 !important;}
+
+#quarto-margin-sidebar {background-color: rgba(250, 248, 243, 0.85);padding: 15px;border-radius: 12px;}

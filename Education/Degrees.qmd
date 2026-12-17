@@ -1,0 +1,89 @@
+---
+title: "Education"
+format: html
+sidebar: education
+---
+
+# Colorado State University \| Fort Collins, CO
+
+## Professional Science Masters in Ecosystem Science and Sustainability
+
+### Certificate in Water Resources
+
+### Certificate in Climate Adaption and Risk Management
+
+#### Courses:
+
+- ESS 500: Ecosystem Science and Sustainability for Professionals
+
+- ESS 516: Climate Justice and Policy
+
+- ESS 523A: Environmental Data Science Applications: Intro
+
+- GRAD 592: Water Resources Seminar
+
+***Planned:***
+
+- *ESS 543: Global Climate Change (Spring 2026)*
+
+- *NRRT 517: Climate Change Communication and Engagement (Spring 2026)*
+
+- *SOC 559: Green Criminology (Spring 2026)*
+
+- *WR 513: Water Sustainability in the Western US (Spring 2026)*
+
+- *WR 514: GIS and Data Analysis in Water Resources (Spring 2026)*
+
+# Boise State University \| Boise, ID \| GPA: 3.8
+
+## Bachelor of Science in Political Science, International Relations and Comparative Politics
+
+### Courses:
+
+- POLS 300: American Political Institution
+
+- POLS 301: Advanced Political Science Methods
+
+- POLS 305: Comparative Politics: Theories
+
+- POLS 306: International Relations
+
+- POLS 315: Political Philosophy
+
+- POLS 411: Applied Strategic Communication
+
+- POLS 425: Politics in Asia
+
+- POLS 426: European Politics
+
+- POLS 434: Environmental Security
+
+- POLS 435: Global Democracy
+
+## Certificate in Conflict Management
+
+### Courses
+
+- CONFLICT 390: Conflict Management
+
+- CONFLICT 401: Negotiation
+
+- CONFLICT 402: Mediation
+
+- CONFLICT 405: Culture and Conflict
+
+- CONFLICT 494: Workplace Relationships Workshop
+
+# Bellevue College \| Bellevue, WA \| GPA: 3.8
+
+## Associates in Arts and Sciences
+
+### Courses
+
+- ENGL 212: Intro to Technical Communication
+
+- PHIL 120: Symbolic Logic
+
+- GEOS 201: Intro to Oceanography
+
+- PSYC 309: Child Development

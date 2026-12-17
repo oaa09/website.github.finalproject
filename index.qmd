@@ -1,11 +1,44 @@
 ---
-title: "Olivia Atlee Website"
+title: "Olivia Atlee"
+about: 
+  template: trestles
+  image: here/Homepage-Photo.jpg
+  image-shape: round
+  links: 
+  - icon: linkedin
+    text: LinkedIn
+    href: https://www.linkedin.com/in/olivia-atlee/
+format: 
+  html: 
+    css: homepage.css
 ---
 
-This is a Quarto website.
+# ABOUT ME
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {#hero-heading}
+I am a graduate student in Ecosystem Science and Sustainability with strong analytical skills and experience in environmental education, program coordination, and community engagement. I am passionate about connecting urban planning, climate adaptation, and water resource management to help build resilient, sustainable, and equitable communities. I have supported environmental projects in nonprofit organizations, AmeriCorps, and research settings. Currently, I work as the Water Education Student Coordinator at the Colorado Water Center, where I help implement Project WET across the State of Colorado. I am looking for opportunities to use my interdisciplinary background and community-focused approach in urban planning, environmental sustainability, and climate resilience projects.
 
-```{r}
-1 + 1
-```
+## Education
+
+- Professional Science Masters in Ecosystem Science and Sustainability \| Colorado State University
+
+- Bachelors of Science in Political Science \| Boise State University
+
+- Associates of Arts and Sciences \| Bellevue College
+
+## Professional Experience
+
+- Water Education Student Coordinator \| Colorado Water Center \| September 2026 - Current
+
+- Volunteer Services Coordinator \| The Peregrine Fund \| January 2025 - August 2026
+
+- Boise National Forest Research Assistant \| Utah State University \| Summer 2024
+
+## Volunteer Work
+
+- Secretary \| Idaho Directors of Volunteer Services \| January 2025 - Current
+
+- Elections Worker \| Ada County Election \| 2024 - 2026
+
+- Volunteer \| Red Cross Idaho, Montana and Eastern Oregon \| Idaho \| 2025
+:::

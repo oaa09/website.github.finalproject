@@ -1,0 +1,26 @@
+body {
+  background-image: url("here/water.jpeg") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;}
+
+.quarto-about-trestles {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);}
+
+.quarto-about-trestles p,
+.quarto-about-trestles h1,
+.quarto-about-trestles h2,
+.quarto-about-trestles li {color: #222222;}
+
+main#quarto-document-content {
+  background-color: rgba(250, 248, 243, 0.90);
+  padding: 35px;
+  border-radius: 18px;color: #1D2B35;}
+
+main#quarto-document-content h1,
+main#quarto-document-content h2,
+main#quarto-document-content h3 {color: #1D2B35;}

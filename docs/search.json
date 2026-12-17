@@ -1,16 +1,128 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Olivia Atlee Website",
+    "objectID": "Volunteering.html",
+    "href": "Volunteering.html",
+    "title": "Volunteering",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Secretary | Idaho Directors of Volunteer Services | Idaho | 2025 - Ongoing\n○ Maintaining accurate meeting minutes, organizing documentation, and supporting communication and coordination among leadership committee and members.\n○ Assist with governance procedures and administrative tasks to ensure smooth nonprofit operations.\n\n\nElections Poll Worker | Ada County Elections | Boise, ID | 2024 - 2026\n○ Performed essential polling place duties including voter registration, voter check‐in, ballot distribution, and monitoring of voting equipment to maintain accurate and secure election processes.\n\n\nAmeriCorps Member | Palouse-Clearwater Environmental Institute | Idaho | 2024-2026\n○ Served two full-time AmeriCorps terms.\n○ Contributed to environmental stewardship projects, community education, and local sustainability efforts across Idaho.\n\n\n\nClick photo to see Serve Idaho AmeriCorps Highlight\n\n\n\n\nAmeriCorps Conference Planning Committee Member | Serve Idaho | Idaho | 2025\n○ Worked with Serve Idaho staff and committee members to plan conference programming, streamline logistics, and support a successful statewide AmeriCorps event.\n\n\nVolunteer | Red Cross Idaho, Montana and Eastern Oregon | Idaho | 2025\n○ Participated in tabling and outreach events.\n○ Installed fire alarms in homes across Idaho as part of Red Cross home fire safety initiatives.\n○ Delivered youth focused disaster preparedness programming as ‘Pedro the Penguin’ mascot for West Ada + Red Cross outreach videos.\n○ Supported Red Cross disaster response training as a mock patient. ○ Assisted Red Cross 2025 AmeriCorps member with volunteer management strategies."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Olivia Atlee",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "I am a graduate student in Ecosystem Science and Sustainability with strong analytical skills and experience in environmental education, program coordination, and community engagement. I am passionate about connecting urban planning, climate adaptation, and water resource management to help build resilient, sustainable, and equitable communities. I have supported environmental projects in nonprofit organizations, AmeriCorps, and research settings. Currently, I work as the Water Education Student Coordinator at the Colorado Water Center, where I help implement Project WET across the State of Colorado. I am looking for opportunities to use my interdisciplinary background and community-focused approach in urban planning, environmental sustainability, and climate resilience projects.\n\n\n\nProfessional Science Masters in Ecosystem Science and Sustainability | Colorado State University\nBachelors of Science in Political Science | Boise State University\nAssociates of Arts and Sciences | Bellevue College\n\n\n\n\n\nWater Education Student Coordinator | Colorado Water Center | September 2026 - Current\nVolunteer Services Coordinator | The Peregrine Fund | January 2025 - August 2026\nBoise National Forest Research Assistant | Utah State University | Summer 2024\n\n\n\n\n\nSecretary | Idaho Directors of Volunteer Services | January 2025 - Current\nElections Worker | Ada County Election | 2024 - 2026\nVolunteer | Red Cross Idaho, Montana and Eastern Oregon | Idaho | 2025"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Olivia Atlee",
+    "section": "",
+    "text": "Professional Science Masters in Ecosystem Science and Sustainability | Colorado State University\nBachelors of Science in Political Science | Boise State University\nAssociates of Arts and Sciences | Bellevue College"
+  },
+  {
+    "objectID": "index.html#professional-experience",
+    "href": "index.html#professional-experience",
+    "title": "Olivia Atlee",
+    "section": "",
+    "text": "Water Education Student Coordinator | Colorado Water Center | September 2026 - Current\nVolunteer Services Coordinator | The Peregrine Fund | January 2025 - August 2026\nBoise National Forest Research Assistant | Utah State University | Summer 2024"
+  },
+  {
+    "objectID": "index.html#volunteer-work",
+    "href": "index.html#volunteer-work",
+    "title": "Olivia Atlee",
+    "section": "",
+    "text": "Secretary | Idaho Directors of Volunteer Services | January 2025 - Current\nElections Worker | Ada County Election | 2024 - 2026\nVolunteer | Red Cross Idaho, Montana and Eastern Oregon | Idaho | 2025"
+  },
+  {
+    "objectID": "Education/Projects.html",
+    "href": "Education/Projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "ID_counties &lt;- counties(state = \"ID\")\n\nRetrieving data for the year 2025\n\nswainson_key &lt;- name_backbone(name = \"Buteo swainsoni\")$usageKey\n\nswainson &lt;- occ_search(taxonKey = swainson_key, stateProvince = \"Idaho\", hasCoordinate = TRUE, limit = 1000)$data\n\nocc_sh &lt;- swainson %&gt;%\n  st_as_sf(\n    coords = c(\"decimalLongitude\", \"decimalLatitude\"), crs = 4326)\n\nocc_prj &lt;- st_transform(occ_sh, st_crs(ID_counties))\n\nID_counties$hawk_count &lt;- lengths(st_intersects(ID_counties, occ_prj))\n\ntmap_options(component.autoscale = FALSE)\ntm_shape(ID_counties) +\n  tm_polygons(fill = \"hawk_count\",\n              fill.scale = tm_scale_intervals(style = \"jenks\", n = 5, values = \"brewer.greens\"),\n              fill.legend = tm_legend(title = \"Swainson's Hawk Observations by Idaho Counties\"),\n              fill.chart = tm_chart_histogram()) +\n  tm_layout(frame = TRUE) +\n  tm_scalebar(position = c(\"center\", \"top\")) +\n  tm_compass(position = c(\"right\", \"top\")) +\n  tm_credits(\"Credits: RGBIF and US Census TIGER/Line\", position = c(\"right\", \"bottom\"))\n\n\n\n\n\n\n\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.",
+    "crumbs": [
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "Education/Projects.html#swainsons-hawk-observations-by-idaho-counties-using-r---fall-2026",
+    "href": "Education/Projects.html#swainsons-hawk-observations-by-idaho-counties-using-r---fall-2026",
+    "title": "Projects",
+    "section": "",
+    "text": "ID_counties &lt;- counties(state = \"ID\")\n\nRetrieving data for the year 2025\n\nswainson_key &lt;- name_backbone(name = \"Buteo swainsoni\")$usageKey\n\nswainson &lt;- occ_search(taxonKey = swainson_key, stateProvince = \"Idaho\", hasCoordinate = TRUE, limit = 1000)$data\n\nocc_sh &lt;- swainson %&gt;%\n  st_as_sf(\n    coords = c(\"decimalLongitude\", \"decimalLatitude\"), crs = 4326)\n\nocc_prj &lt;- st_transform(occ_sh, st_crs(ID_counties))\n\nID_counties$hawk_count &lt;- lengths(st_intersects(ID_counties, occ_prj))\n\ntmap_options(component.autoscale = FALSE)\ntm_shape(ID_counties) +\n  tm_polygons(fill = \"hawk_count\",\n              fill.scale = tm_scale_intervals(style = \"jenks\", n = 5, values = \"brewer.greens\"),\n              fill.legend = tm_legend(title = \"Swainson's Hawk Observations by Idaho Counties\"),\n              fill.chart = tm_chart_histogram()) +\n  tm_layout(frame = TRUE) +\n  tm_scalebar(position = c(\"center\", \"top\")) +\n  tm_compass(position = c(\"right\", \"top\")) +\n  tm_credits(\"Credits: RGBIF and US Census TIGER/Line\", position = c(\"right\", \"bottom\"))\n\n\n\n\n\n\n\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.\n\n\n\nDownload PDF file.",
+    "crumbs": [
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "Education/Degrees.html",
+    "href": "Education/Degrees.html",
+    "title": "Education",
+    "section": "",
+    "text": "ESS 500: Ecosystem Science and Sustainability for Professionals\nESS 516: Climate Justice and Policy\nESS 523A: Environmental Data Science Applications: Intro\nGRAD 592: Water Resources Seminar\n\nPlanned:\n\nESS 543: Global Climate Change (Spring 2026)\nNRRT 517: Climate Change Communication and Engagement (Spring 2026)\nSOC 559: Green Criminology (Spring 2026)\nWR 513: Water Sustainability in the Western US (Spring 2026)\nWR 514: GIS and Data Analysis in Water Resources (Spring 2026)",
+    "crumbs": [
+      "Education"
+    ]
+  },
+  {
+    "objectID": "Education/Degrees.html#professional-science-masters-in-ecosystem-science-and-sustainability",
+    "href": "Education/Degrees.html#professional-science-masters-in-ecosystem-science-and-sustainability",
+    "title": "Education",
+    "section": "",
+    "text": "ESS 500: Ecosystem Science and Sustainability for Professionals\nESS 516: Climate Justice and Policy\nESS 523A: Environmental Data Science Applications: Intro\nGRAD 592: Water Resources Seminar\n\nPlanned:\n\nESS 543: Global Climate Change (Spring 2026)\nNRRT 517: Climate Change Communication and Engagement (Spring 2026)\nSOC 559: Green Criminology (Spring 2026)\nWR 513: Water Sustainability in the Western US (Spring 2026)\nWR 514: GIS and Data Analysis in Water Resources (Spring 2026)",
+    "crumbs": [
+      "Education"
+    ]
+  },
+  {
+    "objectID": "Education/Degrees.html#bachelor-of-science-in-political-science-international-relations-and-comparative-politics",
+    "href": "Education/Degrees.html#bachelor-of-science-in-political-science-international-relations-and-comparative-politics",
+    "title": "Education",
+    "section": "Bachelor of Science in Political Science, International Relations and Comparative Politics",
+    "text": "Bachelor of Science in Political Science, International Relations and Comparative Politics\n\nCourses:\n\nPOLS 300: American Political Institution\nPOLS 301: Advanced Political Science Methods\nPOLS 305: Comparative Politics: Theories\nPOLS 306: International Relations\nPOLS 315: Political Philosophy\nPOLS 411: Applied Strategic Communication\nPOLS 425: Politics in Asia\nPOLS 426: European Politics\nPOLS 434: Environmental Security\nPOLS 435: Global Democracy",
+    "crumbs": [
+      "Education"
+    ]
+  },
+  {
+    "objectID": "Education/Degrees.html#certificate-in-conflict-management",
+    "href": "Education/Degrees.html#certificate-in-conflict-management",
+    "title": "Education",
+    "section": "Certificate in Conflict Management",
+    "text": "Certificate in Conflict Management\n\nCourses\n\nCONFLICT 390: Conflict Management\nCONFLICT 401: Negotiation\nCONFLICT 402: Mediation\nCONFLICT 405: Culture and Conflict\nCONFLICT 494: Workplace Relationships Workshop",
+    "crumbs": [
+      "Education"
+    ]
+  },
+  {
+    "objectID": "Education/Degrees.html#associates-in-arts-and-sciences",
+    "href": "Education/Degrees.html#associates-in-arts-and-sciences",
+    "title": "Education",
+    "section": "Associates in Arts and Sciences",
+    "text": "Associates in Arts and Sciences\n\nCourses\n\nENGL 212: Intro to Technical Communication\nPHIL 120: Symbolic Logic\nGEOS 201: Intro to Oceanography\nPSYC 309: Child Development",
+    "crumbs": [
+      "Education"
+    ]
+  },
+  {
+    "objectID": "Education/SwainsonsHawksIdaho.html",
+    "href": "Education/SwainsonsHawksIdaho.html",
+    "title": "Using R",
+    "section": "",
+    "text": "ID_counties &lt;- counties(state = \"ID\")\n\nRetrieving data for the year 2025\n\nswainson_key &lt;- name_backbone(name = \"Buteo swainsoni\")$usageKey\n\nswainson &lt;- occ_search(taxonKey = swainson_key, stateProvince = \"Idaho\", hasCoordinate = TRUE, limit = 1000)$data\n\nocc_sh &lt;- swainson %&gt;%\n  st_as_sf(\n    coords = c(\"decimalLongitude\", \"decimalLatitude\"), crs = 4326)\n\nocc_prj &lt;- st_transform(occ_sh, st_crs(ID_counties))\n\nID_counties$hawk_count &lt;- lengths(st_intersects(ID_counties, occ_prj))\n\ntmap_options(component.autoscale = FALSE)\ntm_shape(ID_counties) +\n  tm_polygons(fill = \"hawk_count\",\n              fill.scale = tm_scale_intervals(style = \"jenks\", n = 5, values = \"brewer.greens\"),\n              fill.legend = tm_legend(title = \"Swainson's Hawk Observations by Idaho Counties\"),\n              fill.chart = tm_chart_histogram()) +\n  tm_layout(frame = TRUE) +\n  tm_scalebar(position = c(\"center\", \"top\")) +\n  tm_compass(position = c(\"right\", \"top\")) +\n  tm_credits(\"Credits: RGBIF and US Census TIGER/Line\", position = c(\"right\", \"bottom\"))"
+  },
+  {
+    "objectID": "Education/SwainsonsHawksIdaho.html#swainsons-hawk-observations-by-idaho-counties-using-r",
+    "href": "Education/SwainsonsHawksIdaho.html#swainsons-hawk-observations-by-idaho-counties-using-r",
+    "title": "Using R",
+    "section": "",
+    "text": "ID_counties &lt;- counties(state = \"ID\")\n\nRetrieving data for the year 2025\n\nswainson_key &lt;- name_backbone(name = \"Buteo swainsoni\")$usageKey\n\nswainson &lt;- occ_search(taxonKey = swainson_key, stateProvince = \"Idaho\", hasCoordinate = TRUE, limit = 1000)$data\n\nocc_sh &lt;- swainson %&gt;%\n  st_as_sf(\n    coords = c(\"decimalLongitude\", \"decimalLatitude\"), crs = 4326)\n\nocc_prj &lt;- st_transform(occ_sh, st_crs(ID_counties))\n\nID_counties$hawk_count &lt;- lengths(st_intersects(ID_counties, occ_prj))\n\ntmap_options(component.autoscale = FALSE)\ntm_shape(ID_counties) +\n  tm_polygons(fill = \"hawk_count\",\n              fill.scale = tm_scale_intervals(style = \"jenks\", n = 5, values = \"brewer.greens\"),\n              fill.legend = tm_legend(title = \"Swainson's Hawk Observations by Idaho Counties\"),\n              fill.chart = tm_chart_histogram()) +\n  tm_layout(frame = TRUE) +\n  tm_scalebar(position = c(\"center\", \"top\")) +\n  tm_compass(position = c(\"right\", \"top\")) +\n  tm_credits(\"Credits: RGBIF and US Census TIGER/Line\", position = c(\"right\", \"bottom\"))"
+  },
+  {
+    "objectID": "Professional-Experiences.html",
+    "href": "Professional-Experiences.html",
+    "title": "Professional Experience",
+    "section": "",
+    "text": "Water Education Student Coordinator | Colorado Water Center | September 2026 - Current\n○ Support the planning and delivery of Project WET and the Water Workforce Summit and Career Fair.\n○ Manage event logistics, registrations, outreach, and educational materials for water education and workforce development initiatives.\n○ Coordinate stakeholder communications, research, reporting, and administrative processes to support Colorado water education programs.\n\n\nVolunteer Services Coordinator | The Peregrine Fund | January 2025 - August 2026\n○ Managed, coordinated, and supported a team of 110+ volunteers across daily onsite service activities, special events, and off-site community engagement.\n○ Streamlined on boarding and training processes for 30+ new volunteers, improving clarity, consistency, and readiness for long‑term service roles.\n○ Engaged and educated the visiting public on worldwide conservation issues with a focus on the biology, behavior, and ecological significance of raptors.\n○ Managed and maintained an accurate volunteer database, calendar, and online community board.\n○ Gathered and reported data on volunteer engagement and AmeriCorps program impact.\n○ Collaborated with staff to develop methods to diversify, publicize, and expand educational efforts.\n\n\nEnvironment Educator | National Outdoor Learning Alliance | July 2025 - December 2025\n○ Led outdoor education outings and experimental learning classes in natural science, cultural history, and human impacts on Earth systems for ages 3 to 12.\n○ Facilitated activities promoting environmental stewardship, teamwork, and contextual understanding of ecological patterns and their significance in environmental sustainability.\n○ Implemented nature-based and place-based learning strategies.\n\n\nResearch Assistance | Utah State University | July 2024 - October 2024\n○ Executed multi‑site field research across Boise National Forest, gathering visitor use data at trail heads, campgrounds, water‑based recreation areas, and resort facilities to support forest wide recreation monitoring.\n○ Independently navigated complex and remote road networks to reach daily survey coordinates, applying strong spatial awareness and field safety practices in challenging terrain.\n○ Oversaw data management and reporting for visitor surveys, contributing analyses on visitation patterns, economic impact modeling, recreation infrastructure condition assessments, and annual visitation estimates used by forest managers."
   }
 ]

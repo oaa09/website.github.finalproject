@@ -3,19 +3,48 @@ project:
   output-dir: docs
 
 website:
-  title: "Olivia Atlee Website"
-  navbar:
+  title: "OA"
+  page-footer: "Based in Fort Collins, CO"
+  
+  search: 
+    location: navbar
+    type: textbox
+  
+  navbar: 
+    background: "#4F8FBA"
+    foreground: "#FAF8F3" 
+    search: true
+    pinned: true
+    collapse: true
+    collapse-below: lg
+    
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: "About"
+        icon: house-door-fill
+      - sidebar:Education
+      - Professional-Experiences.qmd
+      - Volunteering.qmd
 
+  sidebar:
+    - id: Education
+      title: "Academic Experience"
+      style: "docked"
+      background: "#B8D8BA"
+      foreground: dark
+      collapse-level: 2
+      contents: 
+          - Education/Degrees.qmd
+          - Education/Projects.qmd
+            
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    background: info
+    theme: 
+      - journal
+    css: 
+     - styles.css
+     - homepage.css
     toc: true
 
 editor: visual
